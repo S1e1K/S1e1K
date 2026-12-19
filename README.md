@@ -6,10 +6,8 @@
 
 ---
 
-还有一篇故事和一首诗，想请你连着读。
+<p align="center">
+  愿以文会友。欢迎来<a href="https://kexiangxiong.com/zh">我的网站</a>坐坐，翻翻<a href="https://kexiangxiong.com/zh/archive?collection=sharing">分享集</a>。
+</p>
 
-[《扬州旧事》](https://kexiangxiong.com/zh/thoughts/work-9e769969)写到末尾，哑蝉轻轻唤了一声“公子”。这一声，我也写进了[《赠哑蝉》](https://kexiangxiong.com/zh/thoughts/zeng-yachan)里。
-
-> 恍若扬州初见日，一声公子两眉春。
-
-其余的诗和故事都收在[文思](https://kexiangxiong.com/zh/archive?collection=literature)里。读到哪一篇，有话想说，就在篇末留给我吧。
+<p align="center"><sub>分享集密码　1111</sub></p>
