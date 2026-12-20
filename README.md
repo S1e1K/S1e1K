@@ -7,8 +7,8 @@
 ---
 
 <p align="center">
-  May we make friends through writing. You're welcome to visit my website and browse the Sharing Collection.
-<a href="https://kexiangxiong.com/zh">my website</a>and browse the Sharing Collection.<a href="https://kexiangxiong.com/zh/archive?collection=sharing"></a>。
+  May we make friends through writing.<br>
+  You're welcome to visit <a href="https://kexiangxiong.com/zh">my&nbsp;website</a> and browse the <a href="https://kexiangxiong.com/zh/archive?collection=sharing">Sharing&nbsp;Collection</a>.
 </p>
 
 <p align="center"><sub>Sharing Collection password: 1111</sub></p>
