@@ -7,7 +7,8 @@
 ---
 
 <p align="center">
-  愿以文会友。欢迎来<a href="https://kexiangxiong.com/zh">我的网站</a>坐坐，翻翻<a href="https://kexiangxiong.com/zh/archive?collection=sharing">分享集</a>。
+  May we make friends through writing. You're welcome to visit my website and browse the Sharing Collection.
+<a href="https://kexiangxiong.com/zh">my website</a>and browse the Sharing Collection.<a href="https://kexiangxiong.com/zh/archive?collection=sharing"></a>。
 </p>
 
-<p align="center"><sub>分享集密码　1111</sub></p>
+<p align="center"><sub>Sharing Collection password: 1111</sub></p>
